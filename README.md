@@ -13,8 +13,9 @@
 **Learning next**
 
 - Python
-- Java
+- Rust
 - TypeScript
+- Dart
 
 📍 Based in **Bojonegoro, Indonesia** · 👥 **19** followers · **16** following
 
@@ -36,15 +37,6 @@ A selected project from this GitHub profile.<br/>
 </details>
 
 <details>
-<summary><b>ruang-kelas</b> · JavaScript</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/tsaqibfs/ruang-kelas)
-</details>
-
-<details>
 <summary><b>sgwa</b> · Python</summary>
 
 A selected project from this GitHub profile.<br/>
@@ -53,14 +45,6 @@ A selected project from this GitHub profile.<br/>
 [View repository](https://github.com/tsaqibfs/sgwa)
 </details>
 
-<details>
-<summary><b>tsaqibfs</b> · open source</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/tsaqibfs/tsaqibfs)
-</details>
 
 ## Progress so far
 
