@@ -68,6 +68,6 @@ A selected project from this GitHub profile.<br/>
   <img src="https://www.gitskins.com/api/section/social?username=tsaqibfs&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F73392607%3Fu%3D4aa709a44fcec1eea4354989b9280bfc9aa4f70f%26v%3D4" alt="tsaqibfs social visual" />
 </p>
 
-<a href="https://github.com/tsaqibfs">GitHub</a> · <a href="https://x.com/tsaqibfs">X</a>
+<a href="https://github.com/tsaqibfs">GitHub</a> · <a href="https://x.com/tsaqibfs">X</a> · <a href="https://instagram.com/tsaqibfs">Instagram</a>
 
-<p align="center"><sub>Tsaqib Fadhlurrahman Soka · <a href="https://www.gitskins.com/readme-generator?template=community-student-remix-xzws">Student Remix</a> template by <a href="https://www.gitskins.com/creators/Frost-Asnyc">@Frost-Asnyc</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=student">Student</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=tsaqibfs">GitSkins</a></sub></p>
+<p align="center"><sub>Tsaqib Fadhlurrahman Soka</sub></p>
