@@ -1,65 +1,89 @@
-<div align="center">
-  <a href="https://github.com/Safouene1/support-palestine-banner/blob/master/Markdown-pages/Support.md"><img src="https://raw.githubusercontent.com/Safouene1/support-palestine-banner/master/banner-support.svg" alt="Support Palestine" style="width: 100%;"></a>
-</div>
-<br/>
-<div align="center">
-  <a href="https://stand-with-ukraine.pp.ua"><img src="https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg" alt="Support Ukraine" style="width: 100%;"></a>
-</div>
+## Learning log
 
-<h1 align="center">Hi there, I'm Tsaqib Fadhlurrahman Soka 👋</h1>
-<h3 align="center">Informatics Engineering Student @ PENS | Aspiring DevOps Engineer</h3>
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=tsaqibfs"><img src="https://www.gitskins.com/api/section/hero?username=tsaqibfs&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F73392607%3Fu%3D4aa709a44fcec1eea4354989b9280bfc9aa4f70f%26v%3D4" alt="tsaqibfs hero visual" /></a>
+</p>
 
----
+**Tsaqib Fadhlurrahman Soka** · Frontend or full-stack engineer
 
-Saya adalah mahasiswa Teknik Informatika di Politeknik Elektronika Negeri Surabaya (PENS) yang berfokus penuh pada jalur DevOps, otomatisasi infrastruktur, dan administrasi sistem.
+## Currently learning
 
-- 🔭 Saat ini sedang menempuh studi di **PENS**.
-- 🌱 Fokus mendalami metodologi **DevOps**, **Cloud Infrastructure**, dan implementasi **CI/CD Pipelines**.
-- 🐧 Menggunakan dan mengeksplorasi ekosistem **Linux** sebagai lingkungan utama, dengan fokus pada *system administration* (Fedora/Ubuntu).
-- ⚙️ Tertarik pada otomatisasi tugas menggunakan *scripting* untuk meningkatkan efisiensi alur kerja pengiriman perangkat lunak.
+> Building useful things and learning in public.
 
-<br/>
+**Learning next**
 
-## 🛠️ DevOps Core Stack
+- Python
+- Java
+- TypeScript
 
-**1. Linux & System Administration** <br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu&theme=dark" alt="OS & Admin" />
-</a>
+📍 Based in **Bojonegoro, Indonesia** · 👥 **19** followers · **16** following
 
-**2. Cloud & Containerization** <br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes&theme=dark" alt="Cloud & Containers" />
-</a>
+## Tools I’m practicing
 
-**3. CI/CD & Version Control** <br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" alt="CI/CD" />
-</a>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=tsaqibfs&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F73392607%3Fu%3D4aa709a44fcec1eea4354989b9280bfc9aa4f70f%26v%3D4" alt="tsaqibfs stack visual" />
+</p>
 
-**4. Scripting & Automation** <br/>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,bash&theme=dark" alt="Scripting" />
-</a>
+## Projects in progress
 
-<br/>
+<details>
+<summary><b>TipuSkip</b> · Java</summary>
 
-## 📈 GitHub Stats
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tsaqibfs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Tsaqib's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tsaqibfs&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
+[View repository](https://github.com/tsaqibfs/TipuSkip)
+</details>
 
-<br/>
+<details>
+<summary><b>ruang-kelas</b> · JavaScript</summary>
 
-## 🔗 Connect with me
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/tsaqibfs" target="_blank">
-    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" style="margin-bottom: 5px;" />
-  </a>
-  <a href="https://github.com/tsaqibfs" target="_blank">
-    <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" style="margin-bottom: 5px;" />
-  </a>
-</div>
+[View repository](https://github.com/tsaqibfs/ruang-kelas)
+</details>
+
+<details>
+<summary><b>sgwa</b> · Python</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/tsaqibfs/sgwa)
+</details>
+
+<details>
+<summary><b>tsaqibfs</b> · open source</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/tsaqibfs/tsaqibfs)
+</details>
+
+## Progress so far
+
+- **Current streak:** 0 days
+- **Longest streak:** 4 days
+- **Active days:** 25 days
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=tsaqibfs&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F73392607%3Fu%3D4aa709a44fcec1eea4354989b9280bfc9aa4f70f%26v%3D4" alt="tsaqibfs stats visual" />
+</p>
+
+## Learning streak
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=tsaqibfs&theme=zen" alt="tsaqibfs contribution activity" />
+</p>
+
+## Say hello
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=tsaqibfs&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F73392607%3Fu%3D4aa709a44fcec1eea4354989b9280bfc9aa4f70f%26v%3D4" alt="tsaqibfs social visual" />
+</p>
+
+<a href="https://github.com/tsaqibfs">GitHub</a> · <a href="https://x.com/tsaqibfs">X</a>
+
+<p align="center"><sub>Tsaqib Fadhlurrahman Soka · <a href="https://www.gitskins.com/readme-generator?template=community-student-remix-xzws">Student Remix</a> template by <a href="https://www.gitskins.com/creators/Frost-Asnyc">@Frost-Asnyc</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=student">Student</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=tsaqibfs">GitSkins</a></sub></p>
