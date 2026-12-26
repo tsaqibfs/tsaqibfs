@@ -4,7 +4,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=tsaqibfs"><img src="https://www.gitskins.com/api/section/hero?username=tsaqibfs&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F73392607%3Fu%3D4aa709a44fcec1eea4354989b9280bfc9aa4f70f%26v%3D4" alt="tsaqibfs hero visual" /></a>
 </p>
 
-**Tsaqib Fadhlurrahman Soka** · Frontend or full-stack engineer
+**Tsaqib Fadhlurrahman Soka** · Full-stack engineer
 
 ## Currently learning
 
@@ -13,9 +13,7 @@
 **Learning next**
 
 - Python
-- Rust
 - TypeScript
-- Dart
 
 📍 Based in **Bojonegoro, Indonesia** · 👥 **19** followers · **16** following
 
@@ -28,7 +26,7 @@
 ## Projects in progress
 
 <details>
-<summary><b>TipuSkip</b> · Java</summary>
+<summary><b>gpms</b> · Typescript</summary>
 
 A selected project from this GitHub profile.<br/>
 ⭐ 0 · 🍴 0
